@@ -1,0 +1,28 @@
+{
+  "name": "picadito-back",
+  "version": "1.0.0",
+  "description": "Backend de picadito, una red social de futbol",
+  "main": "src/index.js",
+  "author": "@ElianArismendi @DiegoBarrios",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "tsc && node dist/index.js",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.6.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@types/jsonwebtoken": "^9.0.10",
+    "argon2": "^0.45.2",
+    "express": "^5.3.0",
+    "jsonwebtoken": "^9.0.3"
+  }
+}
